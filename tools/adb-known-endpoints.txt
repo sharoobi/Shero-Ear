@@ -1,0 +1,2 @@
+# Shero Ear known wireless-debug endpoints
+192.168.0.174:39385

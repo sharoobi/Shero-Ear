@@ -1,0 +1,6 @@
+name: shero_ear_signal_bridge
+description: Simple remote signaling bridge for Shero Ear WebRTC sessions.
+publish_to: none
+
+environment:
+  sdk: ^3.11.4

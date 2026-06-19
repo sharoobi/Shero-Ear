@@ -1,0 +1,16 @@
+# Runtime files
+*.tmp
+*.temp
+
+# Local editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PowerShell history exports or ad-hoc logs
+*.log
+
+# Keep tracked:
+#!CONNECT_PHONE_QR.bat
+#!README.md
+#!LICENSE
